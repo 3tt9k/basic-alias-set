@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "report": {
+    "format": "csv",
+    "columns": ["group", "name", "definition"]
+  },
+  "groups": [
+    {
+      "name": "search",
+      "file": "aliases/search.sh",
+      "summary": "listing, navigation and text search"
+    },
+    {
+      "name": "git",
+      "file": "aliases/git.sh",
+      "summary": "short git verbs"
+    }
+  ]
+}
